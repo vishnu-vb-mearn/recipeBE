@@ -1,0 +1,91 @@
+{
+  "Recipes": [
+    {
+      "name": "Potato & Brinjal Sabji",
+      "cuisine": "Indian",
+      "type": "Veg",
+      "ingredients": "2 potatoes, 4 brinjals, 2 tomatoes, 1 green chilli, 1 tbsp oil, 1/2 tsp turmeric powder, 1/2 tsp red chilli powder, 1 tsp salt, water as needed.",
+      "making": "Peel and chop the potatoes, brinjals, tomatoes, and green chilli, Heat oil in a pressure cooker and fry the tomatoes and green chilli, Add salt, red chilli powder, turmeric, potatoes, and brinjals, then stir well, Pour in a little water, close the lid, cook for 1 whistle, lower the flame, and simmer for 20 minutes. Serve with chapatti",
+      "img": "https://www.indianhealthyrecipes.com/wp-content/uploads/2025/06/shahi-korma.jpg",
+      "id": 1
+    },
+    {
+      "name": "Spicy Chicken Fry",
+      "cuisine": "Indian",
+      "type": "Non-veg",
+      "ingredients": "1 cup chicken pieces, 2 tsp curd, 4 tsp ginger-garlic paste, 3 tsp chicken masala powder, 8 tsp oil, 1 tsp lemon juice.",
+      "making": "Mix chicken pieces with curd, ginger-garlic paste, and chicken masala powder in a bowl, then marinate for 30 minutes, Heat oil in a pan and fry the marinated chicken on low flame for 5–10 minutes until cooked, Squeeze lemon juice on top before serving.",
+      "img": "https://gingerskillet.com/wp-content/uploads/2023/09/keralachickenfry_F.jpg",
+      "id": 2
+    }
+  ],
+  "Favourites": [
+    {
+      "name": "Potato & Brinjal Sabji",
+      "cuisine": "Indian",
+      "type": "Veg",
+      "ingredients": "2 potatoes, 4 brinjals, 2 tomatoes, 1 green chilli, 1 tbsp oil, 1/2 tsp turmeric powder, 1/2 tsp red chilli powder, 1 tsp salt, water as needed.",
+      "making": "Peel and chop the potatoes, brinjals, tomatoes, and green chilli, Heat oil in a pressure cooker and fry the tomatoes and green chilli, Add salt, red chilli powder, turmeric, potatoes, and brinjals, then stir well, Pour in a little water, close the lid, cook for 1 whistle, lower the flame, and simmer for 20 minutes. Serve with chapatti",
+      "img": "https://www.indianhealthyrecipes.com/wp-content/uploads/2025/06/shahi-korma.jpg",
+      "id": 1
+    },
+    {
+      "name": "Potato & Brinjal Sabji",
+      "cuisine": "Indian",
+      "type": "Veg",
+      "ingredients": "2 potatoes, 4 brinjals, 2 tomatoes, 1 green chilli, 1 tbsp oil, 1/2 tsp turmeric powder, 1/2 tsp red chilli powder, 1 tsp salt, water as needed.",
+      "making": "Peel and chop the potatoes, brinjals, tomatoes, and green chilli, Heat oil in a pressure cooker and fry the tomatoes and green chilli, Add salt, red chilli powder, turmeric, potatoes, and brinjals, then stir well, Pour in a little water, close the lid, cook for 1 whistle, lower the flame, and simmer for 20 minutes. Serve with chapatti",
+      "img": "https://www.indianhealthyrecipes.com/wp-content/uploads/2025/06/shahi-korma.jpg",
+      "id": 1
+    },
+    {
+      "name": "Spicy Chicken Fry",
+      "cuisine": "Indian",
+      "type": "Non-veg",
+      "ingredients": "1 cup chicken pieces, 2 tsp curd, 4 tsp ginger-garlic paste, 3 tsp chicken masala powder, 8 tsp oil, 1 tsp lemon juice.",
+      "making": "Mix chicken pieces with curd, ginger-garlic paste, and chicken masala powder in a bowl, then marinate for 30 minutes, Heat oil in a pan and fry the marinated chicken on low flame for 5–10 minutes until cooked, Squeeze lemon juice on top before serving.",
+      "img": "https://gingerskillet.com/wp-content/uploads/2023/09/keralachickenfry_F.jpg",
+      "id": 2
+    },
+    
+      {
+        "name": "Potato & Brinjal Sabji",
+        "cuisine": "Indian",
+        "type": "Veg",
+        "ingredients": "2 potatoes, 4 brinjals, 2 tomatoes, 1 green chilli, 1 tbsp oil, 1/2 tsp turmeric powder, 1/2 tsp red chilli powder, 1 tsp salt, water as needed.",
+        "making": "Peel and chop the potatoes, brinjals, tomatoes, and green chilli, Heat oil in a pressure cooker and fry the tomatoes and green chilli, Add salt, red chilli powder, turmeric, potatoes, and brinjals, then stir well, Pour in a little water, close the lid, cook for 1 whistle, lower the flame, and simmer for 20 minutes. Serve with chapatti",
+        "img": "https://www.indianhealthyrecipes.com/wp-content/uploads/2025/06/shahi-korma.jpg",
+        "id": 1
+      },
+      {
+        "name": "Spicy Chicken Fry",
+        "cuisine": "Indian",
+        "type": "Non-veg",
+        "ingredients": "1 cup chicken pieces, 2 tsp curd, 4 tsp ginger-garlic paste, 3 tsp chicken masala powder, 8 tsp oil, 1 tsp lemon juice.",
+        "making": "Mix chicken pieces with curd, ginger-garlic paste, and chicken masala powder in a bowl, then marinate for 30 minutes, Heat oil in a pan and fry the marinated chicken on low flame for 5–10 minutes until cooked, Squeeze lemon juice on top before serving.",
+        "img": "https://gingerskillet.com/wp-content/uploads/2023/09/keralachickenfry_F.jpg",
+        "id": 2
+      }
+    ,
+    
+      {
+        "name": "Potato & Brinjal Sabji",
+        "cuisine": "Indian",
+        "type": "Veg",
+        "ingredients": "2 potatoes, 4 brinjals, 2 tomatoes, 1 green chilli, 1 tbsp oil, 1/2 tsp turmeric powder, 1/2 tsp red chilli powder, 1 tsp salt, water as needed.",
+        "making": "Peel and chop the potatoes, brinjals, tomatoes, and green chilli, Heat oil in a pressure cooker and fry the tomatoes and green chilli, Add salt, red chilli powder, turmeric, potatoes, and brinjals, then stir well, Pour in a little water, close the lid, cook for 1 whistle, lower the flame, and simmer for 20 minutes. Serve with chapatti",
+        "img": "https://www.indianhealthyrecipes.com/wp-content/uploads/2025/06/shahi-korma.jpg",
+        "id": 1
+      },
+      {
+        "name": "Spicy Chicken Fry",
+        "cuisine": "Indian",
+        "type": "Non-veg",
+        "ingredients": "1 cup chicken pieces, 2 tsp curd, 4 tsp ginger-garlic paste, 3 tsp chicken masala powder, 8 tsp oil, 1 tsp lemon juice.",
+        "making": "Mix chicken pieces with curd, ginger-garlic paste, and chicken masala powder in a bowl, then marinate for 30 minutes, Heat oil in a pan and fry the marinated chicken on low flame for 5–10 minutes until cooked, Squeeze lemon juice on top before serving.",
+        "img": "https://gingerskillet.com/wp-content/uploads/2023/09/keralachickenfry_F.jpg",
+        "id": 2
+      }
+    
+  ]
+}
